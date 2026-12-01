@@ -6,8 +6,10 @@ you can read my general musings over at [peterrauscher.com/blog](https://peterra
 
 ---
 
-some repos and apps I've been tinkering with:
+some apps I've been tinkering with to explore agent-integrated applications and infra for agents:
 - [**ghostpost**](https://getghostpost.com) - an app that uses AI to help you clean up anything embarrassing from your digital footprint.
 - [**chrome-cell**](https://github.com/peterrauscher/chrome-cell) - Headed Chrome container cell for agent harnesses with live streaming, persistent sessions, and K8s support.
-- [**BookmarX**](https://github.com/peterrauscher/BookmarX) - Chrome extension organizing messy X/Twitter bookmarks into clean folders using Jev.
-- [**greenkeep**](https://github.com/peterrauscher/greenkeep) - Bring your work commit history home by mirroring private commit activity onto your personal GitHub graph.
+
+i use [omp](https://omp.sh/) in [Tern](https://stencil.so/tern) as my primary ADE, so I've built some plugins and made contributions upstream:
+- [**tern-linear**](https://github.com/peterrauscher/tern-linear): your Linear board drawn as a native Tern pane
+- [**tern-postboy**](https://github.com/peterrauscher/tern-postboy): a Postman-style UI for cURL rendered natively in Tern
