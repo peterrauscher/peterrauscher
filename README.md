@@ -10,7 +10,7 @@ some apps I've been tinkering with to explore agent-integrated applications and 
 - [**ghostpost**](https://getghostpost.com) - an app that uses AI to help you clean up anything embarrassing from your digital footprint.
 - [**chrome-cell**](https://github.com/peterrauscher/chrome-cell) - Headed Chrome container cell for agent harnesses with live streaming, persistent sessions, and K8s support.
 
-i use [omp](https://omp.sh/) in [Tern](https://stencil.so/tern) as my primary ADE, so I've built some plugins and made contributions upstream:
+i use [omp](https://omp.sh/) in [Tern](https://stencil.so/tern) (btw) so I've built some plugins and contribute upstream:
 - [**tern-flashcards**](https://github.com/peterrauscher/tern-flashcards): review your Anki decks without leaving Tern
 - [**tern-linear**](https://github.com/peterrauscher/tern-linear): your Linear board drawn as a native Tern pane
 - [**tern-postboy**](https://github.com/peterrauscher/tern-postboy): a Postman-style UI for cURL rendered natively in Tern
